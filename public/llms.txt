@@ -21,6 +21,7 @@ Agradecimiento: "Este trabajo ha sido financiado por la Universidad de Alcalá a
 
 ## Recursos
 
+- [APT-GRAN CTI report dataset (2018–2024)](https://github.com/GNOSIS-UAH/cti-ttp-dataset): índice curado de 1.394 informes CTI (2018–2024), reserva temporal de 148 informes (2025–2026) y anotaciones MITRE ATT&CK v15.1 para evaluar la extracción de TTPs (datos CC BY 4.0, código Apache-2.0)
 - [TTPs Extraction Pipeline](https://github.com/David-duque03/TTPs_Extraction_Pipeline): pipeline de extracción de TTPs e indicadores de compromiso de informes CTI en PDF (MIT)
 - [TTPAutoGraph](https://github.com/MiguelPilotoMPM/TTPAutoGraph): extracción y análisis visual como grafos de TTPs e IoC de informes CTI (MIT)
 - [Repositorio de la web](https://github.com/GNOSIS-UAH/apt-gran)
