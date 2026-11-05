@@ -63,6 +63,8 @@ const recursos = defineCollection({
     zenodo: z.string().url().optional(),
     huggingface: z.string().url().optional(),
     cita: z.string().optional(),
+    // Repositorio aún privado: no se enlaza y se indica que se liberará más adelante o bajo petición
+    privado: z.boolean().default(false),
   }),
 });
 

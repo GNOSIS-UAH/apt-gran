@@ -85,11 +85,11 @@ if (jsonld === 'recursos') {
     const tipo = d.tipo === 'dataset' ? 'Dataset' : d.tipo === 'documento' ? 'CreativeWork' : 'SoftwareSourceCode';
     const sameAs = [d.zenodo, d.huggingface].filter(Boolean);
     extra.push({
-      '@type': tipo, '@id': d.zenodo ?? d.github ?? `${pagina}#${r.id}`, name: d.titulo, description: (en && d.resumen_en) || d.resumen,
-      ...(d.github && { codeRepository: d.github, url: d.github }), ...(sameAs.length && { sameAs }),
+      '@type': tipo, '@id': d.zenodo ?? (d.privado ? undefined : d.github) ?? `${pagina}#${r.id}`, name: d.titulo, description: (en && d.resumen_en) || d.resumen,
+      ...(d.github && !d.privado && { codeRepository: d.github, url: d.github }), ...(sameAs.length && { sameAs }),
       ...(d.licencia && { license: d.licencia }), ...(d.cita && { citation: d.cita }),
       ...(d.tipo === 'modelo' && { additionalType: 'https://schema.org/MachineLearningModel' }),
-      producer: { '@id': ID.proyecto }, funding: { '@id': ID.ayuda }, isAccessibleForFree: true,
+      producer: { '@id': ID.proyecto }, funding: { '@id': ID.ayuda }, isAccessibleForFree: !d.privado,
     });
   }
 }

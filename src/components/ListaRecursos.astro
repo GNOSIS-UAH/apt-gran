@@ -22,7 +22,9 @@ const grupos = (Object.keys(t.tiposRec) as (keyof typeof t.tiposRec)[])
             {r.data.cita && <p class="card-text nota" style="margin-top:.5rem">{t.comoCitar}: {r.data.cita}</p>}
           </div>
           <div class="card-pie">
-            {r.data.github && <a href={r.data.github} rel="noopener">GitHub</a>}
+            {r.data.privado ? (
+              <span>{t.repoPrivado} · <a href={`mailto:enrique.delahoz@uah.es?subject=${encodeURIComponent(r.data.titulo)}`}>{t.solicitar}</a></span>
+            ) : r.data.github && <a href={r.data.github} rel="noopener">GitHub</a>}
             {r.data.zenodo && <a href={r.data.zenodo} rel="noopener">Zenodo</a>}
             {r.data.licencia && <span>{r.data.licencia}</span>}
           </div>
