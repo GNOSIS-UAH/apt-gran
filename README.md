@@ -14,7 +14,7 @@ npm run build      # genera el sitio en dist/
 
 | Qué | Carpeta | Plantilla |
 |---|---|---|
-| Noticia | `src/content/noticias/` y `noticias/en/` | ver `2026-10-semana-ciencia.md` (campos opcionales `url` y `etiqueta` para un enlace, `imagen` e `imagen_alt` para una foto) |
+| Noticia | `src/content/noticias/` y `noticias/en/` | ver `2026-10-semana-ciencia.md` (campos opcionales `url` y `etiqueta` para un enlace, `imagen`, `imagen_alt` y `mas_imagenes` para fotos) |
 | Resultado | `src/content/resultados/` y `resultados/en/` | `_ejemplo.md.txt` |
 | Publicación | `src/content/publicaciones/` | `_ejemplo.md.txt` |
 | Recurso (dataset, software) | `src/content/recursos/` | `_ejemplo.md.txt` |
@@ -27,10 +27,11 @@ Los ficheros `_ejemplo.md.txt` no se publican.
 
 ### Imágenes en las noticias
 
-Una noticia puede llevar una foto, que se muestra bajo el resumen, con dos campos opcionales:
+Una noticia puede llevar fotos, que se muestran bajo el resumen y enlazan al fichero a tamaño completo. Los campos son opcionales:
 
 - `imagen`: ruta del fichero dentro de `public/`, sin el `base` del sitio (por ejemplo, `img/2026-11-taller-grafos.jpg`).
 - `imagen_alt`: texto alternativo, en el idioma de la noticia. Es obligatorio si hay `imagen`: sin él, la compilación falla.
+- `mas_imagenes`: lista de fotos adicionales, cada una con su `imagen` y su `imagen_alt` (ambos obligatorios). Ver `2026-12-taller-grafos-celebrado.md`.
 
 El ancho y el alto se leen del propio fichero. Antes de añadir una foto, redúcela (1200 px de ancho como máximo, menos de 300 KB) y elimina sus metadatos EXIF.
 

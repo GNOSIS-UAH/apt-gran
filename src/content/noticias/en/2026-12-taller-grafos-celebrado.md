@@ -6,4 +6,7 @@ url: "https://github.com/GNOSIS-UAH/semana-ciencia-grafos"
 etiqueta: "Workshop material"
 imagen: "img/2026-11-taller-grafos.jpg"
 imagen_alt: "A speaker next to the whiteboard in a computer laboratory, with a terminal projected on the screen and two attendees seen from behind in the foreground"
+mas_imagenes:
+  - imagen: "img/2026-11-taller-grafos-financiacion.jpg"
+    imagen_alt: "A speaker next to the whiteboard looks at the screen, which shows the slide with the workshop's funding"
 ---

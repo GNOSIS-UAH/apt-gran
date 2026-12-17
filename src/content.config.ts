@@ -16,6 +16,10 @@ const noticias = defineCollection({
     // Ruta dentro de `public/`, sin `base` (p. ej. img/foto.jpg). Exige `imagen_alt`.
     imagen: z.string().optional(),
     imagen_alt: z.string().trim().min(1).optional(),
+    // Fotos adicionales, que se muestran debajo de `imagen`
+    mas_imagenes: z
+      .array(z.object({ imagen: z.string(), imagen_alt: z.string().trim().min(1) }))
+      .default([]),
   }).refine((n) => !n.imagen || n.imagen_alt, {
     message: 'Si hay «imagen», «imagen_alt» (texto alternativo) es obligatorio.',
     path: ['imagen_alt'],

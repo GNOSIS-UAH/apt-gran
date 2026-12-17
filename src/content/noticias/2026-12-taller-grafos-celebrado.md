@@ -6,4 +6,7 @@ url: "https://github.com/GNOSIS-UAH/semana-ciencia-grafos"
 etiqueta: "Material del taller"
 imagen: "img/2026-11-taller-grafos.jpg"
 imagen_alt: "Un ponente junto a la pizarra de un laboratorio, con una terminal proyectada en la pantalla y dos asistentes de espaldas en primer plano"
+mas_imagenes:
+  - imagen: "img/2026-11-taller-grafos-financiacion.jpg"
+    imagen_alt: "Un ponente junto a la pizarra mira la pantalla, donde se proyecta la diapositiva con la financiación del taller"
 ---
