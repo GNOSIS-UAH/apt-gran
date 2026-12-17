@@ -13,6 +13,12 @@ const noticias = defineCollection({
     resumen: z.string(),
     url: z.string().url().optional(),
     etiqueta: z.string().default('Más información'),
+    // Ruta dentro de `public/`, sin `base` (p. ej. img/foto.jpg). Exige `imagen_alt`.
+    imagen: z.string().optional(),
+    imagen_alt: z.string().trim().min(1).optional(),
+  }).refine((n) => !n.imagen || n.imagen_alt, {
+    message: 'Si hay «imagen», «imagen_alt» (texto alternativo) es obligatorio.',
+    path: ['imagen_alt'],
   }),
 });
 

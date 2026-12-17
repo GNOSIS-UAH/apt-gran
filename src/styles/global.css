@@ -109,7 +109,8 @@ ul, ol { margin: 0 0 1rem; }
 .news table { width: 100%; border-collapse: collapse; }
 .news th { width: 20%; text-align: left; vertical-align: top; font-weight: 700; padding: .5rem 1rem .5rem 0; white-space: nowrap; }
 .news td { padding: .5rem 0; vertical-align: top; }
-@media (max-width: 575px) { .news th { width: auto; } }
+.news__foto { display: block; width: 100%; max-width: 28rem; margin-top: .75rem; border-radius: .25rem; }
+@media (max-width: 575px) { .news th { width: auto; } .news__foto { max-width: 100%; } }
 
 .social { text-align: center; margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.25rem; }
 .social .contact-note { flex-basis: 100%; color: var(--global-text-color-light); font-size: .9rem; margin: .5rem 0 0; }
