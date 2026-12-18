@@ -25,6 +25,7 @@ const grupos = (Object.keys(t.tiposRec) as (keyof typeof t.tiposRec)[])
             {r.data.privado ? (
               <span>{t.repoPrivado} · <a href={`mailto:enrique.delahoz@uah.es?subject=${encodeURIComponent(r.data.titulo)}`}>{t.solicitar}</a></span>
             ) : r.data.github && <a href={r.data.github} rel="noopener">GitHub</a>}
+            {r.data.video && <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/${r.data.video.replace(/^\//, '')}`}>{t.verVideo}</a>}
             {r.data.zenodo && <a href={r.data.zenodo} rel="noopener">Zenodo</a>}
             {r.data.licencia && <span>{r.data.licencia}</span>}
           </div>

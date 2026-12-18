@@ -20,6 +20,8 @@ const noticias = defineCollection({
     mas_imagenes: z
       .array(z.object({ imagen: z.string(), imagen_alt: z.string().trim().min(1) }))
       .default([]),
+    // Vídeo alojado en la propia web (ruta dentro de `public/`). Exige portada y descripción, porque no tiene sonido.
+    video: z.object({ src: z.string(), portada: z.string(), descripcion: z.string().trim().min(1) }).optional(),
   }).refine((n) => !n.imagen || n.imagen_alt, {
     message: 'Si hay «imagen», «imagen_alt» (texto alternativo) es obligatorio.',
     path: ['imagen_alt'],
@@ -75,6 +77,8 @@ const recursos = defineCollection({
     cita: z.string().optional(),
     // Repositorio aún privado: no se enlaza y se indica que se liberará más adelante o bajo petición
     privado: z.boolean().default(false),
+    // Vídeo de demostración alojado en la propia web (ruta dentro de `public/`)
+    video: z.string().optional(),
   }),
 });
 

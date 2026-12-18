@@ -111,7 +111,10 @@ ul, ol { margin: 0 0 1rem; }
 .news td { padding: .5rem 0; vertical-align: top; }
 .news__foto { display: block; width: 100%; max-width: 28rem; margin-top: .75rem; }
 .news__foto img { display: block; width: 100%; border-radius: .25rem; }
-@media (max-width: 575px) { .news th { width: auto; } .news__foto { max-width: 100%; } }
+.news__video { max-width: 36rem; margin: .75rem 0 0; }
+.news__video video { display: block; width: 100%; height: auto; border-radius: .25rem; background: #17212b; }
+.news__video figcaption { margin-top: .4rem; font-size: .875rem; }
+@media (max-width: 575px) { .news th { width: auto; } .news__foto, .news__video { max-width: 100%; } }
 
 .social { text-align: center; margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.25rem; }
 .social .contact-note { flex-basis: 100%; color: var(--global-text-color-light); font-size: .9rem; margin: .5rem 0 0; }

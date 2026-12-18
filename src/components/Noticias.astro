@@ -22,6 +22,9 @@ const fotos = await Promise.all(noticias.map(({ data }) => Promise.all([
   ...(data.imagen ? [foto(data.imagen, data.imagen_alt)] : []),
   ...data.mas_imagenes.map((f) => foto(f.imagen, f.imagen_alt)),
 ])));
+const videos = await Promise.all(noticias.map(async ({ data: { video } }) => video && {
+  ...(await foto(video.portada)), mp4: `${base}/${video.src.replace(/^\//, '')}`, descripcion: video.descripcion,
+}));
 ---
 <div class="news">
   {noticias.length === 0 ? (
@@ -31,7 +34,15 @@ const fotos = await Promise.all(noticias.map(({ data }) => Promise.all([
       {noticias.map((n, i) => (
         <tr>
           <th scope="row">{fecha(n.data.fecha, lang, { day: 'numeric', month: 'short', year: 'numeric' })}</th>
-          <td>{n.data.resumen}{n.data.url && <> <a href={n.data.url} rel="noopener">{n.data.etiqueta}</a>.</>}{fotos[i].map((f) => <a class="news__foto" href={f.src}><img {...f} loading="lazy" /></a>)}</td>
+          <td>{n.data.resumen}{n.data.url && <> <a href={n.data.url} rel="noopener">{n.data.etiqueta}</a>.</>}{fotos[i].map((f) => <a class="news__foto" href={f.src}><img {...f} loading="lazy" /></a>)}{videos[i] && (
+            <figure class="news__video">
+              <video controls preload="none" playsinline poster={videos[i].src} width={videos[i].width} height={videos[i].height} aria-describedby={`video-${i}`}>
+                <source src={videos[i].mp4} type="video/mp4" />
+                <a href={videos[i].mp4}>{t.verVideo}</a>
+              </video>
+              <figcaption id={`video-${i}`}>{videos[i].descripcion}</figcaption>
+            </figure>
+          )}</td>
         </tr>
       ))}
     </table>

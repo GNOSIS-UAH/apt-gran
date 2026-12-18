@@ -33,6 +33,8 @@ Una noticia puede llevar fotos, que se muestran bajo el resumen y enlazan al fic
 - `imagen_alt`: texto alternativo, en el idioma de la noticia. Es obligatorio si hay `imagen`: sin él, la compilación falla.
 - `mas_imagenes`: lista de fotos adicionales, cada una con su `imagen` y su `imagen_alt` (ambos obligatorios). Ver `2026-12-taller-grafos-celebrado.md`.
 
+Una noticia también puede llevar un vídeo alojado en la propia web, sin reproductores externos: campo `video` con `src` (MP4 dentro de `public/`), `portada` (imagen fija) y `descripcion` (qué se ve, porque los vídeos no llevan sonido). Ver `2026-12-demostrador.md`. Un recurso puede enlazar al mismo vídeo con `video`.
+
 El ancho y el alto se leen del propio fichero. Antes de añadir una foto, redúcela (1200 px de ancho como máximo, menos de 300 KB) y elimina sus metadatos EXIF.
 
 ## Idiomas
