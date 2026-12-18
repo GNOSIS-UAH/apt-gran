@@ -5,7 +5,7 @@ resumen: "We present a web demonstrator that analyses public cyber threat intell
 url: "mailto:enrique.delahoz@uah.es"
 etiqueta: "Request access"
 video:
-  src: "video/2026-12-demostrador.mp4"
-  portada: "video/2026-12-demostrador-portada.png"
-  descripcion: "38-second silent video: a public PDF report is uploaded; the demonstrator shows progress by stage, ATT&CK techniques with the quoted passage and page, the indicators the user chooses to include, the STIX 2.1 download and the victims with their quotes."
+  src: "video/2026-12-demostrador-v2.mp4"
+  portada: "video/2026-12-demostrador-v2-portada.png"
+  descripcion: "62-second silent video: a public PDF report is uploaded; the demonstrator shows progress by stage, what the report says about the actor next to what a model suggests without seeing the names, ATT&CK techniques with the quoted passage and page, the indicators the user chooses to include, the STIX 2.1 download, the victims with their quotes and, for an actor the model does not know, the warning that there is not enough evidence."
 ---

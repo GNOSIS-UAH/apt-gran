@@ -5,7 +5,7 @@ resumen: "Presentamos un demostrador web que analiza informes públicos de ciber
 url: "mailto:enrique.delahoz@uah.es"
 etiqueta: "Solicitar acceso"
 video:
-  src: "video/2026-12-demostrador.mp4"
-  portada: "video/2026-12-demostrador-portada.png"
-  descripcion: "Vídeo de 38 segundos, sin sonido: se sube un informe público en PDF; el demostrador muestra el progreso por etapas, las técnicas de ATT&CK con la cita del informe y su página, los indicadores que la persona decide incluir, la descarga en STIX 2.1 y las víctimas con su cita."
+  src: "video/2026-12-demostrador-v2.mp4"
+  portada: "video/2026-12-demostrador-v2-portada.png"
+  descripcion: "Vídeo de 62 segundos, sin sonido: se sube un informe público en PDF; el demostrador muestra el progreso por etapas, lo que dice el informe sobre el actor frente a lo que sugiere un modelo que no ve los nombres, las técnicas de ATT&CK con la cita y su página, los indicadores que la persona decide incluir, la descarga en STIX 2.1, las víctimas con su cita y, con un actor que el modelo no conoce, el aviso de que no hay base suficiente."
 ---
